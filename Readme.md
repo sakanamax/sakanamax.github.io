@@ -37,6 +37,7 @@ English
 
 | 日期  Date     | 演講題目   Topic       | 地點  Place     | 備註   Notes  | 簡報   Slide               |
 | -----------| --------------------------------------------------| --------------| --------------| --------------------- |
+| 2026/12/13 | 看得見的 Agent，摸得著的雲端 | 台灣大學 | DevFest Taipei 2026 https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2026/cohost-gdg-taipei/ | https://bit.ly/sakana20261213 |
 | 2026/12/12 | 看得見的 Agent，摸得著的雲端 | 成功大學 | DevFest Tainan 2026 https://gdg.community.dev/events/details/google-gdg-tainan-presents-devfest-tainan-2026-build-what-you-can-see/cohost-gdg-tainan/ | https://bit.ly/sakana20261212 |
 | 2026/12/6 | 看得見的 Agent，摸得著的雲端 | N型未來學院 | DevFest Changhua 2026 https://gdg.community.dev/events/details/google-gdg-changhua-presents-devfest-changhua-2026/ | https://bit.ly/sakana20261206 |
 | 2026/11/22 | 看得見的 Agent，摸得著的雲端 | 逢甲大學 | DevFest Taichung 2026 https://gdg.community.dev/events/details/google-gdg-taichung-presents-devfest-taichung-2026/ | https://bit.ly/sakana20261122 |
